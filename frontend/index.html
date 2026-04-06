@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supervisório</title>
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+
+  <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="layout">
+    <header class="topbar">
+      <div>
+        <h1>Supervisório ESP32-C3</h1>
+        <div class="subtitle">Mapa e status em tempo real</div>
+      </div>
+      <div id="backendStatus" class="pill pill-warn">Conectando...</div>
+    </header>
+
+    <aside class="sidebar">
+      <section class="card">
+        <h2>Resumo</h2>
+        <div class="metrics">
+          <div class="metric">
+            <span class="label">Total</span>
+            <span class="value" id="metricTotal">0</span>
+          </div>
+          <div class="metric">
+            <span class="label">Ligados</span>
+            <span class="value" id="metricRunning">0</span>
+          </div>
+          <div class="metric">
+            <span class="label">Desligados</span>
+            <span class="value" id="metricStopped">0</span>
+          </div>
+          <div class="metric">
+            <span class="label">Offline</span>
+            <span class="value" id="metricOffline">0</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Dispositivos</h2>
+        <div id="deviceList" class="device-list"></div>
+      </section>
+
+      <section class="card">
+        <h2>Eventos</h2>
+        <div id="eventList" class="event-list"></div>
+      </section>
+    </aside>
+
+    <main class="main">
+      <section class="card map-card">
+        <div id="map"></div>
+      </section>
+    </main>
+  </div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+  <script src="app.js"></script>
+</body>
+</html>

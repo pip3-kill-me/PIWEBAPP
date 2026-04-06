@@ -1,0 +1,11 @@
+# Node
+backend/node_modules
+frontend/node_modules
+
+# PlatformIO
+esp32/.pio
+esp32/.vscode
+
+# OS
+.DS_Store
+Thumbs.db
