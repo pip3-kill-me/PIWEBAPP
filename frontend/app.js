@@ -16,7 +16,7 @@ const markers = new Map();
 let map;
 
 function initMap() {
-  map = L.map("map").setView([-28.6290, -53.0960], 13);
+  map = L.map("map").setView([-28.3868324, -53.9292122], 13);
 
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,

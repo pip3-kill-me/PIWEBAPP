@@ -2,20 +2,26 @@
 #include <WiFi.h>
 #include <HTTPClient.h>
 #include <U8g2lib.h>
-
+#include <InfluxDbClient.h>
+#include <InfluxDbCloud.h>
 // =========================
 // CONFIG
 // =========================
-const char* WIFI_SSID = "62E8";
-const char* WIFI_PASS = "0013121997";
+const char* WIFI_SSID = "abc123";
+const char* WIFI_PASS = "abc112233";
 
-const char* BACKEND_URL = "http://192.168.18.5:3000/api/update";
+const char* BACKEND_URL = "http://192.168.132.231:3000/api/update";
 
-const char* DEVICE_ID   = "esp32c3_oled_02";
-const char* DEVICE_NAME = "ESP32-C3 Teste2";
-
+const char* DEVICE_ID   = "esp32c3-HOSPITAL";
+const char* DEVICE_NAME = "ESP32-C3-HOSPITAL";
+const double LATITUDE  = -28.38501;
+const double LONGITUDE = -53.93034;
+/*
+const char* DEVICE_ID   = "esp32c3-EFA";
+const char* DEVICE_NAME = "ESP32-C3-EFA";
 const double LATITUDE  = -28.38781;
 const double LONGITUDE = -53.92769;
+*/
 
 // =========================
 // OLED
